@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://10th-pharmacies.netlify.app/sitemap.xml
