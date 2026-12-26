@@ -361,3 +361,14 @@ bdi{unicode-bidi:isolate}
 .pwa-sheet-in h2{margin:0 0 10px; font-size:16px}
 .pwa-sheet-in ol{margin:0 0 12px; padding-inline-start:20px; font-size:14px; line-height:1.9; color:var(--color-ink-2)}
 .pwa-sheet-in button{width:100%; padding:11px; border-radius:10px; cursor:pointer; background:var(--color-brand); color:#08101f; border:0; font:700 14px 'Cairo', system-ui, sans-serif;}
+
+/* ===== هيدر الموبايل: البراند في سطر والناف في سطر تحته، من غير أي قص ===== */
+@media (max-width:719px){
+  .header-in{height:auto; min-height:var(--layout-header-height); flex-wrap:wrap; align-items:center; row-gap:6px; padding-block:10px}
+  .brand{flex:1 1 auto; min-width:0}
+  .brand-txt{min-width:0; white-space:nowrap; overflow:hidden}
+  .brand-txt small{display:none}
+  .header-nav{flex:0 0 100%; order:3; gap:var(--space-6); overflow-x:auto; scrollbar-width:none; padding-bottom:2px}
+  .header-nav::-webkit-scrollbar{display:none}
+  .header-nav a{white-space:nowrap; padding-block:4px}
+}
