@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مناوبات الليل في العاشر من رمضان — مفتوح دلوقتي</title>
+<meta name="description" content="مين فاتح دلوقتي في العاشر من رمضان: صيدليات وعيادات ومستشفيات، بحساب مباشر من مواعيد كل مكان، وتاريخ تحديث ظاهر على الصفحة.">
+<link rel="canonical" href="https://thanaweya-bsata.github.io/10th-pharmacies/10th-night.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مناوبات الليل في العاشر من رمضان — مفتوح دلوقتي">
+<meta property="og:description" content="صيدليات وعيادات ومستشفيات في العاشر من رمضان، بحساب مباشر للمفتوح دلوقتي من مواعيد كل مكان.">
+<meta property="og:locale" content="ar_EG">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a0c10">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="دليل العاشر">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap header-in">
+  <a class="brand" href="index.html"><span class="brand-mark">م</span><span class="brand-txt">مناوبات الليل<small>دليل العاشر من رمضان</small></span></a>
+  <nav class="header-nav"><a href="index.html">الصيدليات</a><a href="clinics.html">العيادات</a><a href="10th-hospitals/">المستشفيات</a><a href="10th-shops/">المحلات</a><a href="10th-factories/">المصانع</a><a href="10th-night.html">المناوبات</a></nav>
+</div></header>
+<div class="wrap">
+  <div class="info-strip" id="التحقق">
+    <p>
+      <span class="ts-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>المواعيد هنا منقولة من بطاقة كل صيدلية وعيادة في الدليل نفسها، ومكتوب على كل واحد مصدره وتاريخ قراءته. الصفحة بتحسب المفتوح دلوقتي في المتصفح على توقيت القاهرة، واللي مواعيده مش منشورة مكتوب جنبه «المواعيد غير متاحة» — مفيش مواعيد مخترعة.</span>
+    </p>
+  </div>
+
+  <section class="hero">
+    <h1>مناوبات الليل في العاشر من رمضان</h1>
+    <p>الصفحة دي بتجاوب على سؤال واحد: مين فاتح دلوقتي؟ الحساب بيتعمل لحظة فتح الصفحة وبيتحدث كل دقيقة، والمواعيد نفسها متأرخة تحت.</p>
+    <div class="stats stats-night">
+      <div class="stat"><b id="open-count">—</b><span>مفتوح دلوقتي</span></div>
+      <div class="stat"><b id="now-clock">—</b><span id="now-day">الساعة دلوقتي (القاهرة)</span></div>
+      <div class="stat"><b>٢٦ ديسمبر ٢٠٢٦</b><span>آخر تحديث لبيانات المواعيد</span></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>مفتوح دلوقتي</h2>
+    <p class="note" id="open-note">بيتحسب من مواعيد النهاردة.</p>
+    <div class="cards" id="open-list"></div>
+  </section>
+
+  <section class="panel">
+    <h2>يفتح بعد كده</h2>
+    <p class="note">اللي مقفول دلوقتي، وموعد فتحه الجاي حسب جدول مواعيده.</p>
+    <div class="cards" id="closed-list"></div>
+  </section>
+
+  <section class="panel">
+    <h2>مستشفيات فيها قسم طوارئ</h2>
+    <p class="note">من بيانات صفحات المستشفيات في الدليل. وجود قسم طوارئ منقول من المصدر، لكن التغطية الـ٢٤ ساعة مش مكتوبة عندنا، فمنسوبناهاش.</p>
+    <div class="cards" id="hosp-list"></div>
+  </section>
+
+  <section class="panel">
+    <h2>عيادات بمواعيد مكتوبة</h2>
+    <p class="note">٥ عيادات بس من ٣٤ عندها مواعيد منشورة على بطاقتها. الباقي مواعيده «غير متاحة» وموجود في صفحة العيادات.</p>
+    <div class="cards" id="clinic-list"></div>
+  </section>
+
+  <section class="panel">
+    <h2>إزاي بنحسب «مفتوح دلوقتي»</h2>
+    <p class="note">كل مكان عنده جدول ٧ أيام. لو موعد الإغلاق بعد نص الليل (مثلاً من ٩ ص إلى ٣ ص)، بنحسبه لليوم اللي بعده صح. الحساب بيتعمل في المتصفح على توقيت القاهرة كل دقيقة، فمش محتاج تحديث من عندنا — اللي بيتحدث من عندنا هو المواعيد نفسها، وتاريخ آخر تحديث مكتوب فوق.</p>
+  </section>
+</div>
+<footer class="site-footer"><div class="wrap">
+  <p>دليل مستقل لمدينة العاشر من رمضان. المواعيد منقولة من بطاقة كل مكان، والأرقام بمصدرها، واللي مش متأكد منه مش منزّل.</p>
+  <p class="foot-meta">آخر تحديث: ٢٦ ديسمبر ٢٠٢٦ · <a href="index.html">صيدليات العاشر</a> · <a href="clinics.html">عيادات ومراكز العاشر</a> · <a href="10th-hospitals/">المستشفيات</a></p>
+</div></footer>
+<script src="app.js" defer></script>
+<script>
+const DATA = {"pharms":[{"n":"صيدلية ألبو","u":"صيدلية-ألبو.html","p":"010 1787 7882","a":"","d":{"6":"09:00-03:00","0":"09:00-03:00","1":"09:00-03:00","2":"09:00-03:00","3":"09:00-03:00","4":"09:00-03:00","5":"09:00-00:00"}},{"n":"صيدلية الدبيكي","u":"صيدلية-الدبيكي.html","p":"010 1409 8313","a":"","d":{"6":"08:00-00:00","0":"08:00-00:00","1":"08:00-00:00","2":"08:00-00:00","3":"08:00-00:00","4":"08:00-00:00","5":"08:00-00:00"}},{"n":"صيدلية الدكتور جمال الدين","u":"صيدلية-الدكتور-جمال-الدين.html","p":"055 438 6862","a":"","d":{"6":"09:00-01:00","0":"09:00-01:00","1":"09:00-01:00","2":"09:00-01:00","3":"09:00-01:00","4":"09:00-01:00","5":"12:00-01:00"}},{"n":"صيدلية الرفاعي","u":"صيدلية-الرفاعي.html","p":"055 449 0465","a":"","d":{"6":"24h","0":"24h","1":"24h","2":"24h","3":"24h","4":"24h","5":"24h"}},{"n":"صيدلية العزبي","u":"صيدلية-العزبي.html","p":"023 531 7347","a":"","d":{"6":"08:00-00:30","0":"08:00-00:30","1":"08:00-00:30","2":"08:00-00:30","3":"08:00-00:30","4":"08:00-00:30","5":"08:00-00:30"}},{"n":"صيدلية الغندور بالعاشر من رمضان","u":"صيدلية-الغندور-بالعاشر-من-رمضان.html","p":"010 2722 0909","a":"","d":{"6":"24h","0":"24h","1":"24h","2":"24h","3":"24h","4":"24h","5":"24h"}},{"n":"صيدلية د / ريم الشوبكي","u":"صيدلية-د-ريم-الشوبكي.html","p":"012 2459 0221","a":"","d":{"6":"09:00-00:00","0":"09:30-00:00","1":"09:00-00:00","2":"09:00-00:00","3":"09:00-00:00","4":"09:00-00:00","5":"15:30-00:00"}},{"n":"صيدلية د/ سمر عمار","u":"صيدلية-د-سمر-عمار.html","p":"011 4845 5144","a":"","d":{"6":"24h","0":"24h","1":"24h","2":"24h","3":"24h","4":"24h","5":"24h"}},{"n":"صيدلية د/ مروة سالم محمد","u":"صيدلية-د-مروة-سالم-محمد.html","p":"055 437 0445","a":"","d":{"6":"08:00-22:00","0":"08:00-22:00","1":"08:00-22:00","2":"08:00-22:00","3":"08:00-22:00","4":"08:00-22:00","5":"08:00-22:00"}},{"n":"صيدلية د. سمر","u":"صيدلية-د.-سمر.html","p":"010 3000 8816","a":"","d":{"6":"09:00-01:00","0":"09:00-01:00","1":"09:00-01:00","2":"09:00-01:00","3":"09:00-01:00","4":"09:00-01:00","5":"12:30-01:00"}},{"n":"صيدلية د. مراد","u":"صيدلية-د.-مراد.html","p":"055 438 4854","a":"","d":{"6":"09:00-00:00","0":"09:00-00:00","1":"09:00-00:00","2":"09:00-00:00","3":"09:00-00:00","4":"09:00-00:00","5":"09:00-00:00"}},{"n":"صيدلية د. هارڤى هانى","u":"صيدلية-د.-هارڤى-هانى.html","p":"012 8580 0110","a":"","d":{"6":"10:30-00:00","0":"10:30-00:00","1":"10:30-00:00","2":"10:30-00:00","3":"10:30-00:00","4":"10:30-00:00","5":null}},{"n":"صيدلية د.ناديه الجمال","u":"صيدلية-د.ناديه-الجمال.html","p":"010 9461 0680","a":"","d":{"6":"10:00-00:00","0":"10:00-00:00","1":"10:00-00:00","2":"10:00-00:00","3":"10:00-00:00","4":"10:00-00:00","5":"10:00-00:00"}},{"n":"صيدلية شفاء (د.عبدالرحمن مدحت )","u":"صيدلية-شفاء-(د.عبدالرحمن-مدحت-).html","p":"010 1502 4261","a":"","d":{"6":"08:00-00:00","0":"08:00-00:00","1":"08:00-00:00","2":"08:00-00:00","3":"08:00-00:00","4":"08:00-00:00","5":"08:00-00:00"}},{"n":"صيدلية شمس الجديدة","u":"صيدلية-شمس-الجديدة.html","p":"055 436 9594","a":"","d":{"6":"09:00-02:00","0":"08:00-02:00","1":"08:00-02:00","2":"08:00-02:00","3":"08:00-02:00","4":"08:00-00:00","5":"12:00-01:00"}},{"n":"صيدلية عز الدين (فرع العاشر من رمضان)","u":"صيدلية-عز-الدين-(فرع-العاشر-من-رمضان).html","p":"010 0554 5050","a":"","d":{"6":"24h","0":"24h","1":"24h","2":"24h","3":"24h","4":"24h","5":"24h"}},{"n":"صيدلية غانم","u":"صيدلية-غانم.html","p":"010 1258 1166","a":"","d":{"6":"08:00-01:00","0":"08:00-01:00","1":"08:00-01:00","2":"08:00-01:00","3":"08:00-01:00","4":"08:00-01:00","5":"08:00-01:00"}},{"n":"صيدلية مبروك","u":"صيدلية-مبروك.html","p":"010 2937 4649","a":"","d":{"6":"08:00-02:01","0":"08:00-02:01","1":"08:00-02:01","2":"08:00-02:01","3":"08:00-02:01","4":"08:00-02:01","5":"08:00-02:01"}},{"n":"صيدلية محي الدين","u":"صيدلية-محي-الدين.html","p":"011 1177 6600","a":"","d":{"6":"08:00-04:00","0":"08:00-04:00","1":"08:00-04:00","2":"08:00-04:00","3":"08:00-04:00","4":"08:00-04:00","5":"08:00-04:00"}},{"n":"صيدلية مدحت","u":"صيدلية-مدحت.html","p":"010 1414 7516","a":"","d":{"6":"09:00-01:00","0":"09:00-01:00","1":"09:00-01:00","2":"09:00-01:00","3":"09:00-01:00","4":"09:00-01:00","5":"09:00-01:00"}},{"n":"صيدلية ولاء الدين","u":"صيدلية-ولاء-الدين.html","p":"055 450 2438","a":"","d":{"6":"08:00-04:30","0":"08:00-04:30","1":"08:00-04:30","2":"08:00-04:30","3":"08:00-04:30","4":"08:00-04:30","5":"08:00-04:30"}}],"clinics":[{"n":"Dr. Yasser Refaat Dermatology Clinic","p":"010 0896 0812","a":"جلدية وتجميل · Doha el Asher, Ordoneya, أول العاشر من رمضان، ‬","r":"17:30-22:30"},{"n":"مركز براعم لطب الأطفال","p":"055 449 0203","a":"أطفال · امام البنك الأهلي بجوار موقف السيارات العمومي ميدان الأردنية","r":"24h"},{"n":"معامل فحوصات - Fohosat Labs","p":"010 9114 3011","a":"تحاليل طبية · أمام جامعة الابتكار، شارع الموقف الجديد","r":"24h"},{"n":"مختبرات عناية ـ Care Labs للتحاليل الطبية","p":"010 1995 5155","a":"تحاليل طبية · سكاي مول - الموقف الجديد، طريق مصر النور، ثان العاشر من رمضان","r":"24h"},{"n":"مركز الدكتورة/فاطمة ابوسريع السيد للنساء والتوليد والعقم","p":"010 0660 7007","a":"نساء وتوليد · مول سما(1، الأردنية _، شارع السنترال، _","r":"24h"}],"hosp":[{"n":"مستشفى العاشر من رمضان الجامعي","p":"","e":true},{"n":"مستشفى ابن سينا","p":"","e":false},{"n":"مستشفى الهلال الأخضر","p":"","e":false},{"n":"مستشفى الغندور","p":"","e":false},{"n":"مستشفى محمد فريد خميس التخصصي","p":"","e":true},{"n":"مستشفى الرشاد","p":"","e":false},{"n":"مستشفى السلام الخيري","p":"","e":false},{"n":"مستشفى الهيئة العامة للتأمين الصحي","p":"","e":true},{"n":"مركز بركة الطبي","p":"","e":false},{"n":"مستشفى براعم للأطفال","p":"","e":true}]};
+
+const AR='٠١٢٣٤٥٦٧٨٩';
+const ar = n => String(n).replace(/[0-9]/g, d => AR[+d]);
+const DAYNAMES=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+
+function cairoNow(){
+  const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false});
+  const p=f.formatToParts(new Date());
+  const g=t=>p.find(x=>x.type===t).value;
+  const map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+  return {day:map[g('weekday')], h:+g('hour')%24, m:+g('minute')};
+}
+const toMin = s => { const [h,m]=s.split(':').map(Number); return h*60+m; };
+function fmt(min){
+  min=((min%1440)+1440)%1440;
+  const h=Math.floor(min/60), m=min%60;
+  const h12 = h%12===0?12:h%12;
+  const ap = h<12?'ص':'م';
+  return ar(h12)+':'+ar(String(m).padStart(2,'0'))+' '+ap;
+}
+function win(dayStr){
+  if(!dayStr) return null;
+  if(dayStr==='24h') return {open:0, close:1440, all:true};
+  const [a,b]=dayStr.split('-');
+  let o=toMin(a), c=toMin(b);
+  if(c<=o) c+=1440; // بعد نص الليل
+  return {open:o, close:c, all:false};
+}
+function status(days, now){
+  const nowMin=now.h*60+now.m;
+  const today=win(days[String(now.day)]);
+  const yest=win(days[String((now.day+6)%7)]);
+  if(today && today.all) return {open:true, label:'مفتوح ٢٤ ساعة', closeMin:null};
+  if(today && nowMin>=today.open && nowMin<today.close)
+    return {open:true, label:'مفتوح لحد '+fmt(today.close), closeMin:today.close};
+  if(yest && !yest.all && yest.close>1440 && nowMin < yest.close-1440)
+    return {open:true, label:'مفتوح لحد '+fmt(yest.close-1440), closeMin:yest.close-1440};
+  // الجاي
+  for(let k=0;k<8;k++){
+    const d=(now.day+k)%7;
+    const w=win(days[String(d)]);
+    if(!w) continue;
+    if(k===0 && w.all) return {open:true,label:'مفتوح ٢٤ ساعة',closeMin:null};
+    if(k===0 && nowMin>=w.open && nowMin<w.close) return {open:true,label:'مفتوح لحد '+fmt(w.close),closeMin:w.close};
+    if(k===0 && nowMin<w.open) return {open:false,label:'مقفول — يفتح '+fmt(w.open),openMin:w.open,day:k};
+    if(k>0) return {open:false,label:'مقفول — يفتح '+fmt(w.open)+' '+(k===1?'بكرة':DAYNAMES[d]),openMin:w.open,day:k};
+  }
+  return {open:false,label:'المواعيد غير متاحة'};
+}
+
+function card({title, phone, addr, statusLine, cls, href, kind}){
+  const el=document.createElement(href?'a':'div');
+  el.className='card night-card';
+  if(href){ el.href=href; }
+  el.innerHTML =
+    '<div class="card-body">'+
+      '<div class="card-top"><h3 class="card-title">'+title+'</h3>'+(kind?'<span class="chip '+(cls||'chip--neutral')+'">'+kind+'</span>':'')+'</div>'+
+      (addr?'<div class="card-meta"><span class="org">'+addr+'</span></div>':'')+
+      '<div class="card-facts">'+
+        (phone?'<span><bdi dir="ltr">'+phone+'</bdi></span>':'<span>التليفون: غير متاح</span>')+
+        '<span class="'+(statusLine.indexOf('مفتوح')===0?'st-open':'st-closed')+'">'+statusLine+'</span>'+
+      '</div>'+
+    '</div>';
+  return el;
+}
+
+function render(){
+  const now=cairoNow();
+  document.getElementById('now-clock').textContent = fmt(now.h*60+now.m).replace(/ (ص|م)$/, ' $1');
+  document.getElementById('now-day').textContent = 'الساعة دلوقتي (القاهرة) — '+DAYNAMES[now.day];
+
+  const openEl=document.getElementById('open-list');
+  const closedEl=document.getElementById('closed-list');
+  openEl.innerHTML=''; closedEl.innerHTML='';
+
+  const items=[];
+  DATA.pharms.forEach(p=>{
+    const st=status(p.d, now);
+    items.push({title:p.n, phone:p.p, addr:p.a, href:p.u, st, kind:'صيدلية'});
+  });
+  DATA.clinics.forEach(c=>{
+    const days={}; for(let d=0;d<7;d++) days[String(d)]=c.r;
+    const st=status(days, now);
+    items.push({title:c.n, phone:c.p, addr:c.a, st, kind:'عيادة', cls:'chip--verified'});
+  });
+
+  const open=items.filter(x=>x.st.open);
+  const closed=items.filter(x=>!x.st.open);
+  open.sort((a,b)=>{
+    const ac=a.st.closeMin==null?9999:a.st.closeMin, bc=b.st.closeMin==null?9999:b.st.closeMin;
+    return bc-ac;
+  });
+  closed.sort((a,b)=>(a.st.day||0)-(b.st.day||0));
+
+  document.getElementById('open-count').textContent = ar(open.length);
+  document.getElementById('open-note').textContent = 'بيتحسب من مواعيد النهاردة ('+DAYNAMES[now.day]+') الساعة '+fmt(now.h*60+now.m)+'. الترتيب: اللي بيقفل بعد كده الأول.';
+
+  if(!open.length){ openEl.innerHTML='<p class="note">مفيش مكان مفتوح دلوقتي حسب المواعيد المنشورة.</p>'; }
+  open.forEach(x=> openEl.appendChild(card({title:x.title, phone:x.phone, addr:x.addr, statusLine:x.st.label, kind:x.kind, cls:x.cls, href:x.href})));
+  closed.forEach(x=> closedEl.appendChild(card({title:x.title, phone:x.phone, addr:x.addr, statusLine:x.st.label, kind:x.kind, cls:x.cls, href:x.href})));
+
+  const hEl=document.getElementById('hosp-list');
+  if(!hEl.dataset.done){
+    DATA.hosp.filter(h=>h.e).forEach(h=>{
+      hEl.appendChild(card({title:h.n, phone:h.p, addr:'', statusLine:'فيه قسم طوارئ — التغطية الليلية غير متاحة', kind:'طوارئ', cls:'chip--warn'}));
+    });
+    hEl.dataset.done='1';
+  }
+  const cEl=document.getElementById('clinic-list');
+  if(!cEl.dataset.done){
+    DATA.clinics.forEach(c=>{
+      const days={}; for(let d=0;d<7;d++) days[String(d)]=c.r;
+      const st=status(days, cairoNow());
+      cEl.appendChild(card({title:c.n, phone:c.p, addr:c.a, statusLine:st.label, kind:'عيادة', cls:'chip--verified'}));
+    });
+    cEl.dataset.done='1';
+  }
+}
+render();
+setInterval(render, 60000);
+</script>
+</body>
+</html>
