@@ -1,0 +1,24 @@
+{
+  "name": "دليل العاشر من رمضان",
+  "short_name": "دليل العاشر",
+  "description": "دليل مدينة العاشر من رمضان: صيدليات ومستشفيات وعيادات ومحلات ومصانع، وكل رقم مكتوب جنبه مصدره.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html?src=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0c10",
+  "theme_color": "#0a0c10",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "الصيدليات", "url": "./index.html" },
+    { "name": "المستشفيات", "url": "./10th-hospitals/" },
+    { "name": "المحلات", "url": "./10th-shops/" },
+    { "name": "المصانع", "url": "./10th-factories/" }
+  ]
+}
