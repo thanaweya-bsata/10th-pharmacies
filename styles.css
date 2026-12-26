@@ -393,3 +393,33 @@ bdi{unicode-bidi:isolate}
 .night-card .card-body{padding:var(--space-6)}
 .st-open{color:#5ee0a8; font-weight:var(--font-weight-semibold)}
 .st-closed{color:var(--color-ink-muted)}
+
+/* ===== فهرس الأقسام (الصفحة الرئيسية) ===== */
+.sections{display:grid; gap:var(--space-4); margin-top:var(--space-6)}
+@media (min-width:640px){.sections{grid-template-columns:1fr 1fr}}
+@media (min-width:1024px){.sections{grid-template-columns:repeat(3,1fr)}}
+.section-card{
+  display:flex; flex-direction:column; gap:var(--space-2);
+  background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-md);
+  padding:var(--space-6); text-decoration:none; color:var(--color-ink);
+}
+a.section-card:hover{border-color:rgba(76,141,255,.45)}
+.section-card .sc-top{display:flex; align-items:center; gap:var(--space-3)}
+.section-card .sc-ic{
+  flex:none; width:34px; height:34px; border-radius:10px; display:grid; place-items:center;
+  background:var(--color-brand-soft); color:var(--color-brand); font-weight:700; font-size:15px;
+}
+.section-card h3{margin:0; font-size:var(--font-size-md)}
+.section-card .sc-count{font-size:var(--font-size-sm); color:var(--color-ink-2)}
+.section-card .sc-note{font-size:var(--font-size-micro); color:var(--color-ink-muted); line-height:1.7}
+.section-card.is-soon{opacity:.72}
+.section-card.is-soon .sc-ic{background:var(--color-neutral-soft); color:var(--color-ink-muted)}
+.prices-banner{
+  display:flex; align-items:center; justify-content:space-between; gap:var(--space-4); flex-wrap:wrap;
+  margin-top:var(--space-6); padding:var(--space-6);
+  background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-md);
+}
+.prices-banner h2{margin:0; font-size:var(--font-size-title)}
+.prices-banner p{margin:var(--space-2) 0 0; font-size:var(--font-size-sm); color:var(--color-ink-2); line-height:1.8}
+.back-index{margin:var(--space-4) 0 0}
+.back-index a{color:var(--color-brand); font-weight:var(--font-weight-semibold)}
