@@ -372,3 +372,15 @@ bdi{unicode-bidi:isolate}
   .header-nav::-webkit-scrollbar{display:none}
   .header-nav a{white-space:nowrap; padding-block:4px}
 }
+
+/* ===== منافذ البيع (قسم المصانع) ===== */
+.outlets-panel{margin-top:var(--space-7)}
+.outlets-panel h2{margin:0 0 var(--space-3); font-size:var(--font-size-title)}
+.outlet-list{display:grid; gap:var(--space-5); margin-top:var(--space-5)}
+@media (min-width:720px){.outlet-list{grid-template-columns:repeat(3,1fr)}}
+.outlet{background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-md); padding:var(--space-6)}
+.outlet h3{margin:0 0 var(--space-3); font-size:var(--font-size-md); color:var(--color-ink)}
+.outlet ul{margin:0; padding-inline-start:18px; font-size:var(--font-size-sm); line-height:1.9; color:var(--color-ink-2)}
+.outlet ul b{color:var(--color-ink)}
+.outlet .src{margin:var(--space-4) 0 0; font-size:var(--font-size-micro); color:var(--color-ink-muted); line-height:1.7}
+.outlet .src a{color:var(--color-brand)}
