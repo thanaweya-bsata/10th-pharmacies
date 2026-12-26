@@ -384,3 +384,12 @@ bdi{unicode-bidi:isolate}
 .outlet ul b{color:var(--color-ink)}
 .outlet .src{margin:var(--space-4) 0 0; font-size:var(--font-size-micro); color:var(--color-ink-muted); line-height:1.7}
 .outlet .src a{color:var(--color-brand)}
+
+/* ===== مناوبات الليل ===== */
+.stats-night .stat b{font-size:var(--font-size-title); letter-spacing:-.2px}
+.night-card{display:block; text-decoration:none}
+.night-card .card-title{margin:0; font-size:var(--font-size-md)}
+.night-card .card-top{display:flex; align-items:center; justify-content:space-between; gap:var(--space-3); flex-wrap:wrap}
+.night-card .card-body{padding:var(--space-6)}
+.st-open{color:#5ee0a8; font-weight:var(--font-weight-semibold)}
+.st-closed{color:var(--color-ink-muted)}
